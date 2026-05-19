@@ -1,0 +1,20 @@
+{
+  "name": "event-riddle-deck",
+  "version": "1.0.0",
+  "description": "CLI/TUI 工具，输入不良事件ID，系统从病程记录、护理记录、计费记录中提取矛盾点，输出「线索牌式」分步排查卡片，用户按线索逐步核实，最终生成「事件矛盾排查说明书」供科主任/医务科会签。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.9.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "tsx": "^4.22.2",
+    "typescript": "^6.0.3"
+  }
+}

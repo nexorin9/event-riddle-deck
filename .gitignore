@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+temp/
+
+# Cache directories
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Environment files (keep .env.example but not real .env)
+.env
+.env.local
+.env.*.local
+
+# Data files (keep sample data, exclude runtime outputs)
+data/*.json
+!data/events.json
+!data/progress.json
+!data/nursing.json
+!data/billing.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Round metadata (do not publish)
+score.json
